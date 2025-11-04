@@ -1,0 +1,10 @@
+runner\Runner.class
+testcases\HomePageTest.class
+testcases\DashBoardTest.class
+testbase\BaseTest.class
+testcases\StoreEntryTest.class
+listener\MyTestNGListener.class
+runner\ReadingXLS.class
+runner\DataUtil.class
+runner\JSONRunner.class
+runner\TestNGRunner.class

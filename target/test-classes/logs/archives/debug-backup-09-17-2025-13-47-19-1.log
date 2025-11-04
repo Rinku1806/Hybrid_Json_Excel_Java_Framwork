@@ -1,0 +1,36 @@
+2025-09-17 13:14:34.070 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-17 13:14:34.078 DEBUG ApplicationKeywords:187 - Starting test StoreEntryTestCases-VerifyStoreEntryTitle-It.1
+2025-09-17 13:14:34.150 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:14:34.208 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:14:35.379 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:14:35.395 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:14:36.079 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:14:36.100 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:14:36.742 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-17 13:14:36.742 DEBUG ApplicationKeywords:187 - Starting test HomePageTestCases-VerifySignInButtonPresence-It.1
+2025-09-17 13:14:36.746 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:14:36.760 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:14:37.385 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-17 13:14:37.386 DEBUG ApplicationKeywords:187 - Starting test DashBoardTestCases-Verifylogin-It.1
+2025-09-17 13:14:37.389 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:14:37.404 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:14:38.017 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:14:38.031 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:45:01.642 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-17 13:45:01.646 DEBUG ApplicationKeywords:187 - Starting test StoreEntryTestCases-VerifyStoreEntryTitle-It.1
+2025-09-17 13:45:01.719 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:45:01.746 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:45:02.726 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:45:02.753 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:45:03.357 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:45:03.380 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:45:04.048 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-17 13:45:04.049 DEBUG ApplicationKeywords:187 - Starting test HomePageTestCases-VerifySignInButtonPresence-It.1
+2025-09-17 13:45:04.052 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:45:04.065 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:45:04.740 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-17 13:45:04.740 DEBUG ApplicationKeywords:187 - Starting test DashBoardTestCases-Verifylogin-It.1
+2025-09-17 13:45:04.744 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:45:04.761 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-09-17 13:45:05.380 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-17 13:45:05.395 DEBUG ApplicationKeywords:187 - Opening The Browser chrome

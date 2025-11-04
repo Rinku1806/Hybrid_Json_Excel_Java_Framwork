@@ -1,0 +1,24 @@
+2025-09-19 12:53:13.873 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-19 12:53:16.034 DEBUG ApplicationKeywords:187 - Starting test VerifyHomePageTitle
+2025-09-19 12:53:41.662 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-19 12:53:50.320 DEBUG ApplicationKeywords:187 - Opening The Browser null
+2025-09-19 13:13:13.622 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-19 13:13:13.624 DEBUG ApplicationKeywords:187 - Starting test VerifyHomePageTitle
+2025-09-19 13:13:13.708 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-19 13:13:14.070 DEBUG ApplicationKeywords:187 - Opening The Browser null
+2025-09-19 13:13:14.097 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-19 13:13:14.098 DEBUG ApplicationKeywords:187 - Starting test VerifySignInButtonPresence
+2025-09-19 13:13:14.101 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-19 13:13:14.128 DEBUG ApplicationKeywords:187 - Opening The Browser null
+2025-09-19 13:13:14.145 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-19 13:13:14.145 DEBUG ApplicationKeywords:187 - Starting test VerifyStoreEntryTitle
+2025-09-19 13:13:14.148 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-19 13:13:14.170 DEBUG ApplicationKeywords:187 - Opening The Browser null
+2025-09-19 13:13:14.185 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-19 13:13:14.185 DEBUG ApplicationKeywords:187 - Starting test Verifylogin
+2025-09-19 13:13:14.189 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-19 13:13:14.205 DEBUG ApplicationKeywords:187 - Opening The Browser null
+2025-09-19 13:13:14.219 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-09-19 13:13:14.219 DEBUG ApplicationKeywords:187 - Starting test verifyAvailablePets
+2025-09-19 13:13:14.222 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-09-19 13:13:14.241 DEBUG ApplicationKeywords:187 - Opening The Browser null
