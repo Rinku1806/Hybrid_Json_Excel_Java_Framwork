@@ -4,7 +4,7 @@
   <test thread-count="5" name="DashBoardTestCases-Verifylogin-It.1(failed)">
     <parameter name="runmode" value="Y"/>
     <parameter name="password" value="j2ee"/>
-    <parameter name="datafilpath" value="C:\Users\MSI\eclipse-workspace\HybridFramework_Javab//src//test//resources//jsons//xls_data//Data.xlsx"/>
+    <parameter name="datafilpath" value="C:\Users\MSI\eclipse-workspace\Hybrid_Json_Excel_Java_Framwork//src//test//resources//jsons//xls_data//Data.xlsx"/>
     <parameter name="browserName" value="chrome"/>
     <parameter name="iteration" value="0"/>
     <parameter name="suitename" value="JPetStore Suite"/>

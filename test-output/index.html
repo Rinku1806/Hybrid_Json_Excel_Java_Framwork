@@ -137,7 +137,7 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-JPetStore_Suite" title="testcases.DashBoardTest" class="method navigator-link" hash-for-method="verifyAvailablePets(org.testng.TestRunner@22eacea8)">verifyAvailablePets(org.testng.TestRunner@22eacea8)</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-JPetStore_Suite" title="testcases.DashBoardTest" class="method navigator-link" hash-for-method="verifyAvailablePets(org.testng.TestRunner@1cb08dff)">verifyAvailablePets(org.testng.TestRunner@1cb08dff)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-JPetStore_Suite -->
@@ -164,14 +164,14 @@
                   </a> <!-- verifyAllPets -->
                   <span class="method-name">verifyAllPets</span>
                   <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[@id=&apos;Catalog&apos;]/table/tbody&quot;}
-  (Session info: chrome=141.0.7390.123)
+  (Session info: chrome=142.0.7444.60)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: &apos;4.17.0&apos;, revision: &apos;e52b1be057*&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.12&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.3&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [2d3d645411179b9c960b4b1b2b581bd2, findElement {value=//*[@id=&apos;Catalog&apos;]/table/tbody, using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62078}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62078/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 2d3d645411179b9c960b4b1b2b581bd2
+Command: [a25ca2e1047245fa49a673584938acef, findElement {using=xpath, value=//*[@id=&apos;Catalog&apos;]/table/tbody}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.61 (9884f628acbc..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60299}, goog:processID: 22144, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60299/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a25ca2e1047245fa49a673584938acef
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
@@ -183,21 +183,52 @@ Session ID: 2d3d645411179b9c960b4b1b2b581bd2
 	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:356)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:350)
-	at keywords.GenericKeywords.getElement(GenericKeywords.java:135)
+	at keywords.GenericKeywords.getElement(GenericKeywords.java:136)
 	at keywords.ApplicationKeywords.verifyTableEntitites(ApplicationKeywords.java:87)
 	at driver.DriverScript.executeTest(DriverScript.java:76)
 	at testcases.DashBoardTest.verifyAllPets(DashBoardTest.java:54)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 	at runner.TestNGRunner.run(TestNGRunner.java:86)
 	at runner.JSONRunner.main(JSONRunner.java:109)
 	at org.codehaus.mojo.exec.ExecJavaMojo$1.run(ExecJavaMojo.java:279)
-	at java.base/java.lang.Thread.run(Thread.java:842)
-... Removed 29 stack frames
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 25 stack frames
 </div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-JPetStore_Suite-class-failed -->
+          <div class="suite-JPetStore_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testcases.DashBoardTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAvailablePets(org.testng.TestRunner@1cb08dff)">
+                  </a> <!-- verifyAvailablePets(org.testng.TestRunner@1cb08dff) -->
+                  <span class="method-name">verifyAvailablePets</span>
+                  <span class="parameters">(org.testng.TestRunner@1cb08dff)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-JPetStore_Suite-class-passed -->
+          <div class="suite-JPetStore_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testcases.HomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="VerifyHomePageTitle">
+                  </a> <!-- VerifyHomePageTitle -->
+                  <span class="method-name">VerifyHomePageTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-JPetStore_Suite-class-passed -->
           <div class="suite-JPetStore_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -227,37 +258,6 @@ Session ID: 2d3d645411179b9c960b4b1b2b581bd2
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-JPetStore_Suite-class-passed -->
-          <div class="suite-JPetStore_Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">testcases.HomePageTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="VerifyHomePageTitle">
-                  </a> <!-- VerifyHomePageTitle -->
-                  <span class="method-name">VerifyHomePageTitle</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-JPetStore_Suite-class-passed -->
-          <div class="suite-JPetStore_Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">testcases.DashBoardTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyAvailablePets(org.testng.TestRunner@22eacea8)">
-                  </a> <!-- verifyAvailablePets(org.testng.TestRunner@22eacea8) -->
-                  <span class="method-name">verifyAvailablePets</span>
-                  <span class="parameters">(org.testng.TestRunner@22eacea8)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-JPetStore_Suite-class-passed -->
         </div> <!-- panel JPetStore_Suite -->
         <div panel-name="test-xml-JPetStore_Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
@@ -270,7 +270,7 @@ Session ID: 2d3d645411179b9c960b4b1b2b581bd2
   &lt;test thread-count=&quot;5&quot; name=&quot;StoreEntryTestCases-VerifyStoreEntryTitle-It.1&quot;&gt;
     &lt;parameter name=&quot;runmode&quot; value=&quot;Y&quot;/&gt;
     &lt;parameter name=&quot;password&quot; value=&quot;j2ee&quot;/&gt;
-    &lt;parameter name=&quot;datafilpath&quot; value=&quot;C:\Users\MSI\eclipse-workspace\HybridFramework_Javab//src//test//resources//jsons//xls_data//Data.xlsx&quot;/&gt;
+    &lt;parameter name=&quot;datafilpath&quot; value=&quot;C:\Users\MSI\eclipse-workspace\Hybrid_Json_Excel_Java_Framwork//src//test//resources//jsons//xls_data//Data.xlsx&quot;/&gt;
     &lt;parameter name=&quot;browserName&quot; value=&quot;chrome&quot;/&gt;
     &lt;parameter name=&quot;iteration&quot; value=&quot;0&quot;/&gt;
     &lt;parameter name=&quot;suitename&quot; value=&quot;JPetStore Suite&quot;/&gt;
@@ -289,7 +289,7 @@ Session ID: 2d3d645411179b9c960b4b1b2b581bd2
   &lt;test thread-count=&quot;5&quot; name=&quot;HomePageTestCases-VerifySignInButtonPresence-It.1&quot;&gt;
     &lt;parameter name=&quot;runmode&quot; value=&quot;Y&quot;/&gt;
     &lt;parameter name=&quot;password&quot; value=&quot;j2ee&quot;/&gt;
-    &lt;parameter name=&quot;datafilpath&quot; value=&quot;C:\Users\MSI\eclipse-workspace\HybridFramework_Javab//src//test//resources//jsons//xls_data//Data.xlsx&quot;/&gt;
+    &lt;parameter name=&quot;datafilpath&quot; value=&quot;C:\Users\MSI\eclipse-workspace\Hybrid_Json_Excel_Java_Framwork//src//test//resources//jsons//xls_data//Data.xlsx&quot;/&gt;
     &lt;parameter name=&quot;browserName&quot; value=&quot;chrome&quot;/&gt;
     &lt;parameter name=&quot;iteration&quot; value=&quot;0&quot;/&gt;
     &lt;parameter name=&quot;suitename&quot; value=&quot;JPetStore Suite&quot;/&gt;
@@ -306,7 +306,7 @@ Session ID: 2d3d645411179b9c960b4b1b2b581bd2
   &lt;test thread-count=&quot;5&quot; name=&quot;DashBoardTestCases-Verifylogin-It.1&quot;&gt;
     &lt;parameter name=&quot;runmode&quot; value=&quot;Y&quot;/&gt;
     &lt;parameter name=&quot;password&quot; value=&quot;j2ee&quot;/&gt;
-    &lt;parameter name=&quot;datafilpath&quot; value=&quot;C:\Users\MSI\eclipse-workspace\HybridFramework_Javab//src//test//resources//jsons//xls_data//Data.xlsx&quot;/&gt;
+    &lt;parameter name=&quot;datafilpath&quot; value=&quot;C:\Users\MSI\eclipse-workspace\Hybrid_Json_Excel_Java_Framwork//src//test//resources//jsons//xls_data//Data.xlsx&quot;/&gt;
     &lt;parameter name=&quot;browserName&quot; value=&quot;chrome&quot;/&gt;
     &lt;parameter name=&quot;iteration&quot; value=&quot;0&quot;/&gt;
     &lt;parameter name=&quot;suitename&quot; value=&quot;JPetStore Suite&quot;/&gt;
@@ -368,27 +368,27 @@ data.addRows(6);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'verifyAllPets')
 data.setCell(0, 2, 'testcases.DashBoardTest')
-data.setCell(0, 3, 69663);
+data.setCell(0, 3, 68264);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'verifyAvailablePets')
 data.setCell(1, 2, 'testcases.DashBoardTest')
-data.setCell(1, 3, 8675);
+data.setCell(1, 3, 8136);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'Verifylogin')
 data.setCell(2, 2, 'testcases.StoreEntryTest')
-data.setCell(2, 3, 8126);
+data.setCell(2, 3, 7992);
 data.setCell(3, 0, 3)
 data.setCell(3, 1, 'VerifyStoreEntryTitle')
 data.setCell(3, 2, 'testcases.StoreEntryTest')
-data.setCell(3, 3, 3702);
+data.setCell(3, 3, 7367);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'VerifySignInButtonPresence')
 data.setCell(4, 2, 'testcases.StoreEntryTest')
-data.setCell(4, 3, 3382);
+data.setCell(4, 3, 3411);
 data.setCell(5, 0, 5)
 data.setCell(5, 1, 'VerifyHomePageTitle')
 data.setCell(5, 2, 'testcases.HomePageTest')
-data.setCell(5, 3, 2595);
+data.setCell(5, 3, 2651);
 window.suiteTableData['JPetStore_Suite']= { tableData: data, tableDiv: 'times-div-JPetStore_Suite'}
 return data;
 }
@@ -421,84 +421,84 @@ return data;
             <div class="chronological-class">
               <div class="chronological-class-name">testcases.StoreEntryTest</div> <!-- chronological-class-name -->
               <div class="configuration-test before">
-                <span class="method-name">beforeTest(org.testng.TestRunner@5736488a)</span>
+                <span class="method-name">beforeTest(org.testng.TestRunner@6be43ed)</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-test before -->
               <div class="configuration-method before">
-                <span class="method-name">beforeMethod(org.testng.TestRunner@5736488a)</span>
-                <span class="method-start">168 ms</span>
+                <span class="method-name">beforeMethod(org.testng.TestRunner@6be43ed)</span>
+                <span class="method-start">167 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">VerifyStoreEntryTitle</span>
-                <span class="method-start">203 ms</span>
+                <span class="method-start">225 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method before">
-                <span class="method-name">beforeMethod(org.testng.TestRunner@5736488a)</span>
-                <span class="method-start">3912 ms</span>
+                <span class="method-name">beforeMethod(org.testng.TestRunner@6be43ed)</span>
+                <span class="method-start">7599 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">VerifySignInButtonPresence</span>
-                <span class="method-start">3914 ms</span>
+                <span class="method-start">7600 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method before">
-                <span class="method-name">beforeMethod(org.testng.TestRunner@5736488a)</span>
-                <span class="method-start">7298 ms</span>
+                <span class="method-name">beforeMethod(org.testng.TestRunner@6be43ed)</span>
+                <span class="method-start">11012 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">Verifylogin</span>
-                <span class="method-start">7299 ms</span>
+                <span class="method-start">11013 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-test after">
-                <span class="method-name">quit(org.testng.TestRunner@5736488a)</span>
-                <span class="method-start">15426 ms</span>
+                <span class="method-name">quit(org.testng.TestRunner@6be43ed)</span>
+                <span class="method-start">19007 ms</span>
               </div> <!-- configuration-test after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testcases.HomePageTest</div> <!-- chronological-class-name -->
               <div class="configuration-test before">
-                <span class="method-name">beforeTest(org.testng.TestRunner@24c1305b)</span>
-                <span class="method-start">15740 ms</span>
+                <span class="method-name">beforeTest(org.testng.TestRunner@633c868f)</span>
+                <span class="method-start">19297 ms</span>
               </div> <!-- configuration-test before -->
               <div class="configuration-method before">
-                <span class="method-name">beforeMethod(org.testng.TestRunner@24c1305b)</span>
-                <span class="method-start">15755 ms</span>
+                <span class="method-name">beforeMethod(org.testng.TestRunner@633c868f)</span>
+                <span class="method-start">19310 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">VerifyHomePageTitle</span>
-                <span class="method-start">15756 ms</span>
+                <span class="method-start">19311 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-test after">
-                <span class="method-name">quit(org.testng.TestRunner@24c1305b)</span>
-                <span class="method-start">18352 ms</span>
+                <span class="method-name">quit(org.testng.TestRunner@633c868f)</span>
+                <span class="method-start">21963 ms</span>
               </div> <!-- configuration-test after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">testcases.DashBoardTest</div> <!-- chronological-class-name -->
               <div class="configuration-test before">
-                <span class="method-name">beforeTest(org.testng.TestRunner@22eacea8)</span>
-                <span class="method-start">18467 ms</span>
+                <span class="method-name">beforeTest(org.testng.TestRunner@1cb08dff)</span>
+                <span class="method-start">22081 ms</span>
               </div> <!-- configuration-test before -->
               <div class="configuration-method before">
-                <span class="method-name">beforeMethod(org.testng.TestRunner@22eacea8)</span>
-                <span class="method-start">18478 ms</span>
+                <span class="method-name">beforeMethod(org.testng.TestRunner@1cb08dff)</span>
+                <span class="method-start">22091 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">verifyAllPets</span>
-                <span class="method-start">18480 ms</span>
+                <span class="method-start">22092 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method before">
-                <span class="method-name">beforeMethod(org.testng.TestRunner@22eacea8)</span>
-                <span class="method-start">88146 ms</span>
+                <span class="method-name">beforeMethod(org.testng.TestRunner@1cb08dff)</span>
+                <span class="method-start">90359 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">verifyAvailablePets(org.testng.TestRunner@22eacea8)</span>
-                <span class="method-start">88147 ms</span>
+                <span class="method-name">verifyAvailablePets(org.testng.TestRunner@1cb08dff)</span>
+                <span class="method-start">90360 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-test after">
-                <span class="method-name">quit(org.testng.TestRunner@22eacea8)</span>
-                <span class="method-start">96823 ms</span>
+                <span class="method-name">quit(org.testng.TestRunner@1cb08dff)</span>
+                <span class="method-start">98497 ms</span>
               </div> <!-- configuration-test after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

@@ -1,234 +1,96 @@
-2025-10-25 19:39:45.587 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 19:39:45.593 DEBUG ApplicationKeywords:187 - Starting test StoreEntryTestCases-VerifyStoreEntryTitle-It.1
-2025-10-25 19:39:45.662 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:39:45.682 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:39:46.503 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:39:48.477 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:39:48.477 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:39:49.362 DEBUG ApplicationKeywords:187 - Validating title
-2025-10-25 19:39:49.378 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:39:49.393 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:39:49.937 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:39:51.934 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:39:51.934 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:39:52.851 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:39:52.888 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:39:52.902 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:39:53.442 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:39:55.412 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:39:55.413 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:39:58.373 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 19:39:58.374 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:39:58.722 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 19:39:58.723 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:39:58.775 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 19:39:58.775 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:39:58.816 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 19:39:58.816 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:39:58.872 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 19:39:58.873 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:39:58.922 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 19:39:58.922 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 19:40:01.616 DEBUG ApplicationKeywords:187 - Checking presence of SIGNOUT_LINK_xpath
-2025-10-25 19:40:01.942 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 19:40:01.942 DEBUG ApplicationKeywords:187 - Starting test HomePageTestCases-VerifySignInButtonPresence-It.1
-2025-10-25 19:40:01.944 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:40:01.959 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:40:02.499 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:40:05.746 DEBUG ApplicationKeywords:187 - Validating title
-2025-10-25 19:40:05.870 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 19:40:05.870 DEBUG ApplicationKeywords:187 - Starting test DashBoardTestCases-Verifylogin-It.1
-2025-10-25 19:40:05.873 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:40:05.887 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:40:06.448 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:40:08.397 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:40:08.397 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:40:11.264 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 19:40:11.264 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:40:11.606 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 19:40:11.606 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:40:11.665 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 19:40:11.666 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:40:11.703 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 19:40:11.703 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:40:11.755 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 19:40:11.755 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:40:11.805 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 19:40:11.805 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 19:40:14.577 DEBUG ApplicationKeywords:187 - Clicking on BIRDS_LOCATOR_xpath
-2025-10-25 19:40:14.578 DEBUG ApplicationKeywords:187 - Checking presence of BIRDS_LOCATOR_xpath
-2025-10-25 19:40:14.626 DEBUG ApplicationKeywords:187 - Checking presence of BIRDTABLE_LOCATOR_xpath
-2025-10-25 19:41:14.738 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:41:14.751 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:41:15.285 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:41:17.246 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:41:17.247 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:41:20.097 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 19:41:20.097 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:41:20.458 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 19:41:20.458 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:41:20.501 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 19:41:20.501 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:41:20.541 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 19:41:20.541 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:41:20.602 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 19:41:20.602 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:41:20.649 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 19:41:20.649 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 19:41:22.704 DEBUG ApplicationKeywords:187 - Checking presence of DASHBOARD_CONTENT_id
-2025-10-25 19:53:57.581 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 19:53:57.584 DEBUG ApplicationKeywords:187 - Starting test StoreEntryTestCases-VerifyStoreEntryTitle-It.1
-2025-10-25 19:53:57.662 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:53:57.684 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:53:58.495 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:54:00.520 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:54:00.521 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:54:01.411 DEBUG ApplicationKeywords:187 - Validating title
-2025-10-25 19:54:01.429 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:54:01.445 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:54:01.994 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:54:03.946 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:54:03.946 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:54:04.795 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:54:04.829 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:54:04.843 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:54:05.365 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:54:07.332 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:54:07.332 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:54:10.262 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 19:54:10.262 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:54:10.627 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 19:54:10.628 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:54:10.750 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 19:54:10.750 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:54:10.810 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 19:54:10.810 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:54:10.870 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 19:54:10.870 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:54:10.924 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 19:54:10.924 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 19:54:12.982 DEBUG ApplicationKeywords:187 - Checking presence of SIGNOUT_LINK_xpath
-2025-10-25 19:54:13.315 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 19:54:13.315 DEBUG ApplicationKeywords:187 - Starting test HomePageTestCases-VerifySignInButtonPresence-It.1
-2025-10-25 19:54:13.318 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:54:13.332 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:54:13.921 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:54:16.004 DEBUG ApplicationKeywords:187 - Validating title
-2025-10-25 19:54:16.134 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 19:54:16.134 DEBUG ApplicationKeywords:187 - Starting test DashBoardTestCases-Verifylogin-It.1
-2025-10-25 19:54:16.136 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:54:16.150 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:54:16.683 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:54:18.664 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:54:18.665 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:54:21.562 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 19:54:21.562 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:54:21.892 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 19:54:21.892 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:54:21.934 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 19:54:21.934 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:54:21.974 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 19:54:21.974 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:54:22.027 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 19:54:22.027 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:54:22.081 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 19:54:22.081 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 19:54:24.131 DEBUG ApplicationKeywords:187 - Clicking on BIRDS_LOCATOR_xpath
-2025-10-25 19:54:24.132 DEBUG ApplicationKeywords:187 - Checking presence of BIRDS_LOCATOR_xpath
-2025-10-25 19:54:24.182 DEBUG ApplicationKeywords:187 - Checking presence of BIRDTABLE_LOCATOR_xpath
-2025-10-25 19:55:24.324 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:55:24.338 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:55:24.921 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:55:26.898 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:55:26.899 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:55:29.743 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 19:55:29.744 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:55:30.117 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 19:55:30.117 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:55:30.168 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 19:55:30.169 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:55:30.208 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 19:55:30.208 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:55:30.268 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 19:55:30.268 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:55:30.318 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 19:55:30.318 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 19:55:32.368 DEBUG ApplicationKeywords:187 - Checking presence of DASHBOARD_CONTENT_id
-2025-10-25 19:59:45.206 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 19:59:45.210 DEBUG ApplicationKeywords:187 - Starting test StoreEntryTestCases-VerifyStoreEntryTitle-It.1
-2025-10-25 19:59:45.276 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:59:45.297 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:59:46.072 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:59:48.070 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:59:48.070 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:59:48.952 DEBUG ApplicationKeywords:187 - Validating title
-2025-10-25 19:59:48.969 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:59:48.984 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:59:49.509 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:59:51.468 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:59:51.468 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:59:52.300 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:59:52.355 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 19:59:52.369 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 19:59:52.938 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 19:59:54.963 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 19:59:54.965 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 19:59:57.793 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 19:59:57.793 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 19:59:58.189 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 19:59:58.190 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:59:58.234 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 19:59:58.234 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 19:59:58.274 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 19:59:58.274 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:59:58.344 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 19:59:58.344 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 19:59:58.400 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 19:59:58.400 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 20:00:00.452 DEBUG ApplicationKeywords:187 - Checking presence of SIGNOUT_LINK_xpath
-2025-10-25 20:00:00.809 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 20:00:00.810 DEBUG ApplicationKeywords:187 - Starting test HomePageTestCases-VerifySignInButtonPresence-It.1
-2025-10-25 20:00:00.812 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 20:00:00.826 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 20:00:01.415 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 20:00:03.397 DEBUG ApplicationKeywords:187 - Validating title
-2025-10-25 20:00:03.532 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
-2025-10-25 20:00:03.532 DEBUG ApplicationKeywords:187 - Starting test DashBoardTestCases-Verifylogin-It.1
-2025-10-25 20:00:03.535 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 20:00:03.551 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 20:00:04.128 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 20:00:07.116 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 20:00:07.116 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 20:00:10.055 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 20:00:10.056 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 20:00:10.837 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 20:00:10.837 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 20:00:10.879 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 20:00:10.879 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 20:00:10.916 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 20:00:10.916 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 20:00:10.972 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 20:00:10.972 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 20:00:11.019 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 20:00:11.020 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 20:00:13.074 DEBUG ApplicationKeywords:187 - Clicking on BIRDS_LOCATOR_xpath
-2025-10-25 20:00:13.074 DEBUG ApplicationKeywords:187 - Checking presence of BIRDS_LOCATOR_xpath
-2025-10-25 20:00:13.126 DEBUG ApplicationKeywords:187 - Checking presence of BIRDTABLE_LOCATOR_xpath
-2025-10-25 20:01:13.203 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
-2025-10-25 20:01:13.216 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
-2025-10-25 20:01:13.790 DEBUG ApplicationKeywords:187 - Navigating to TEST_URL
-2025-10-25 20:01:15.780 DEBUG ApplicationKeywords:187 - Clicking on ENTER_STORE_LINK_xpath
-2025-10-25 20:01:15.780 DEBUG ApplicationKeywords:187 - Checking presence of ENTER_STORE_LINK_xpath
-2025-10-25 20:01:18.605 DEBUG ApplicationKeywords:187 - Clicking on SIGNIN_LINK_xpath
-2025-10-25 20:01:18.606 DEBUG ApplicationKeywords:187 - Checking presence of SIGNIN_LINK_xpath
-2025-10-25 20:01:18.949 DEBUG ApplicationKeywords:187 - Clearing text field USERNAME_INPUT_xpath
-2025-10-25 20:01:18.949 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 20:01:19.003 DEBUG ApplicationKeywords:187 - Typing in USERNAME_INPUT_xpath . Data j2ee
-2025-10-25 20:01:19.003 DEBUG ApplicationKeywords:187 - Checking presence of USERNAME_INPUT_xpath
-2025-10-25 20:01:19.041 DEBUG ApplicationKeywords:187 - Clearing text field PASSWORD_INPUT_xpath
-2025-10-25 20:01:19.041 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 20:01:19.094 DEBUG ApplicationKeywords:187 - Typing in PASSWORD_INPUT_xpath . Data j2ee
-2025-10-25 20:01:19.094 DEBUG ApplicationKeywords:187 - Checking presence of PASSWORD_INPUT_xpath
-2025-10-25 20:01:19.141 DEBUG ApplicationKeywords:187 - Clicking on LOGIN_BUTTON_xpath
-2025-10-25 20:01:19.141 DEBUG ApplicationKeywords:187 - Checking presence of LOGIN_BUTTON_xpath
-2025-10-25 20:01:21.846 DEBUG ApplicationKeywords:187 - Checking presence of DASHBOARD_CONTENT_id
+2025-11-06 18:17:15.155 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-11-06 18:17:15.163 DEBUG ApplicationKeywords:187 - Starting test StoreEntryTestCases-VerifyStoreEntryTitle-It.1
+2025-11-06 18:17:15.238 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-11-06 18:17:15.271 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-11-06 18:17:16.120 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-11-06 18:17:16.140 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-11-06 18:17:16.779 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-11-06 18:17:16.799 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-11-06 18:17:17.407 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-11-06 18:17:17.407 DEBUG ApplicationKeywords:187 - Starting test HomePageTestCases-VerifySignInButtonPresence-It.1
+2025-11-06 18:17:17.410 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-11-06 18:17:17.423 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-11-06 18:17:18.080 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-11-06 18:17:18.080 DEBUG ApplicationKeywords:187 - Starting test DashBoardTestCases-Verifylogin-It.1
+2025-11-06 18:17:18.083 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-11-06 18:17:18.103 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-11-06 18:17:18.718 DEBUG ApplicationKeywords:187 - Starting to create a portfolio
+2025-11-06 18:17:18.733 DEBUG ApplicationKeywords:187 - Opening The Browser chrome
+2025-11-06 18:37:51.544 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-11-06 18:37:51.547 DEBUG ApplicationKeywords:188 - Starting test StoreEntryTestCases-VerifyStoreEntryTitle-It.1
+2025-11-06 18:37:51.636 DEBUG ApplicationKeywords:188 - Starting to create a portfolio
+2025-11-06 18:37:51.657 DEBUG ApplicationKeywords:188 - Opening The Browser chrome
+2025-11-06 18:37:56.003 DEBUG ApplicationKeywords:188 - Navigating to TEST_URL
+2025-11-06 18:37:58.136 DEBUG ApplicationKeywords:188 - Clicking on ENTER_STORE_LINK_xpath
+2025-11-06 18:37:58.138 DEBUG ApplicationKeywords:188 - Checking presence of ENTER_STORE_LINK_xpath
+2025-11-06 18:37:58.980 DEBUG ApplicationKeywords:188 - Validating title
+2025-11-06 18:37:58.998 DEBUG ApplicationKeywords:188 - Starting to create a portfolio
+2025-11-06 18:37:59.015 DEBUG ApplicationKeywords:188 - Opening The Browser chrome
+2025-11-06 18:37:59.582 DEBUG ApplicationKeywords:188 - Navigating to TEST_URL
+2025-11-06 18:38:01.539 DEBUG ApplicationKeywords:188 - Clicking on ENTER_STORE_LINK_xpath
+2025-11-06 18:38:01.539 DEBUG ApplicationKeywords:188 - Checking presence of ENTER_STORE_LINK_xpath
+2025-11-06 18:38:02.373 DEBUG ApplicationKeywords:188 - Checking presence of SIGNIN_LINK_xpath
+2025-11-06 18:38:02.410 DEBUG ApplicationKeywords:188 - Starting to create a portfolio
+2025-11-06 18:38:02.425 DEBUG ApplicationKeywords:188 - Opening The Browser chrome
+2025-11-06 18:38:02.974 DEBUG ApplicationKeywords:188 - Navigating to TEST_URL
+2025-11-06 18:38:04.933 DEBUG ApplicationKeywords:188 - Clicking on ENTER_STORE_LINK_xpath
+2025-11-06 18:38:04.934 DEBUG ApplicationKeywords:188 - Checking presence of ENTER_STORE_LINK_xpath
+2025-11-06 18:38:07.766 DEBUG ApplicationKeywords:188 - Clicking on SIGNIN_LINK_xpath
+2025-11-06 18:38:07.767 DEBUG ApplicationKeywords:188 - Checking presence of SIGNIN_LINK_xpath
+2025-11-06 18:38:08.108 DEBUG ApplicationKeywords:188 - Clearing text field USERNAME_INPUT_xpath
+2025-11-06 18:38:08.108 DEBUG ApplicationKeywords:188 - Checking presence of USERNAME_INPUT_xpath
+2025-11-06 18:38:08.161 DEBUG ApplicationKeywords:188 - Typing in USERNAME_INPUT_xpath . Data j2ee
+2025-11-06 18:38:08.161 DEBUG ApplicationKeywords:188 - Checking presence of USERNAME_INPUT_xpath
+2025-11-06 18:38:08.206 DEBUG ApplicationKeywords:188 - Clearing text field PASSWORD_INPUT_xpath
+2025-11-06 18:38:08.206 DEBUG ApplicationKeywords:188 - Checking presence of PASSWORD_INPUT_xpath
+2025-11-06 18:38:08.261 DEBUG ApplicationKeywords:188 - Typing in PASSWORD_INPUT_xpath . Data j2ee
+2025-11-06 18:38:08.261 DEBUG ApplicationKeywords:188 - Checking presence of PASSWORD_INPUT_xpath
+2025-11-06 18:38:08.312 DEBUG ApplicationKeywords:188 - Clicking on LOGIN_BUTTON_xpath
+2025-11-06 18:38:08.312 DEBUG ApplicationKeywords:188 - Checking presence of LOGIN_BUTTON_xpath
+2025-11-06 18:38:10.370 DEBUG ApplicationKeywords:188 - Checking presence of SIGNOUT_LINK_xpath
+2025-11-06 18:38:10.705 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-11-06 18:38:10.705 DEBUG ApplicationKeywords:188 - Starting test HomePageTestCases-VerifySignInButtonPresence-It.1
+2025-11-06 18:38:10.708 DEBUG ApplicationKeywords:188 - Starting to create a portfolio
+2025-11-06 18:38:10.725 DEBUG ApplicationKeywords:188 - Opening The Browser chrome
+2025-11-06 18:38:11.322 DEBUG ApplicationKeywords:188 - Navigating to TEST_URL
+2025-11-06 18:38:13.354 DEBUG ApplicationKeywords:188 - Validating title
+2025-11-06 18:38:13.486 INFO  ApplicationKeywords:40 - Configuration & Log configuration completed
+2025-11-06 18:38:13.486 DEBUG ApplicationKeywords:188 - Starting test DashBoardTestCases-Verifylogin-It.1
+2025-11-06 18:38:13.489 DEBUG ApplicationKeywords:188 - Starting to create a portfolio
+2025-11-06 18:38:13.503 DEBUG ApplicationKeywords:188 - Opening The Browser chrome
+2025-11-06 18:38:14.106 DEBUG ApplicationKeywords:188 - Navigating to TEST_URL
+2025-11-06 18:38:16.145 DEBUG ApplicationKeywords:188 - Clicking on ENTER_STORE_LINK_xpath
+2025-11-06 18:38:16.146 DEBUG ApplicationKeywords:188 - Checking presence of ENTER_STORE_LINK_xpath
+2025-11-06 18:38:18.989 DEBUG ApplicationKeywords:188 - Clicking on SIGNIN_LINK_xpath
+2025-11-06 18:38:18.990 DEBUG ApplicationKeywords:188 - Checking presence of SIGNIN_LINK_xpath
+2025-11-06 18:38:19.319 DEBUG ApplicationKeywords:188 - Clearing text field USERNAME_INPUT_xpath
+2025-11-06 18:38:19.319 DEBUG ApplicationKeywords:188 - Checking presence of USERNAME_INPUT_xpath
+2025-11-06 18:38:19.363 DEBUG ApplicationKeywords:188 - Typing in USERNAME_INPUT_xpath . Data j2ee
+2025-11-06 18:38:19.363 DEBUG ApplicationKeywords:188 - Checking presence of USERNAME_INPUT_xpath
+2025-11-06 18:38:19.403 DEBUG ApplicationKeywords:188 - Clearing text field PASSWORD_INPUT_xpath
+2025-11-06 18:38:19.403 DEBUG ApplicationKeywords:188 - Checking presence of PASSWORD_INPUT_xpath
+2025-11-06 18:38:19.456 DEBUG ApplicationKeywords:188 - Typing in PASSWORD_INPUT_xpath . Data j2ee
+2025-11-06 18:38:19.456 DEBUG ApplicationKeywords:188 - Checking presence of PASSWORD_INPUT_xpath
+2025-11-06 18:38:19.506 DEBUG ApplicationKeywords:188 - Clicking on LOGIN_BUTTON_xpath
+2025-11-06 18:38:19.506 DEBUG ApplicationKeywords:188 - Checking presence of LOGIN_BUTTON_xpath
+2025-11-06 18:38:21.575 DEBUG ApplicationKeywords:188 - Clicking on BIRDS_LOCATOR_xpath
+2025-11-06 18:38:21.576 DEBUG ApplicationKeywords:188 - Checking presence of BIRDS_LOCATOR_xpath
+2025-11-06 18:38:21.624 DEBUG ApplicationKeywords:188 - Checking presence of BIRDTABLE_LOCATOR_xpath
+2025-11-06 18:39:21.757 DEBUG ApplicationKeywords:188 - Starting to create a portfolio
+2025-11-06 18:39:21.772 DEBUG ApplicationKeywords:188 - Opening The Browser chrome
+2025-11-06 18:39:22.345 DEBUG ApplicationKeywords:188 - Navigating to TEST_URL
+2025-11-06 18:39:24.352 DEBUG ApplicationKeywords:188 - Clicking on ENTER_STORE_LINK_xpath
+2025-11-06 18:39:24.353 DEBUG ApplicationKeywords:188 - Checking presence of ENTER_STORE_LINK_xpath
+2025-11-06 18:39:27.248 DEBUG ApplicationKeywords:188 - Clicking on SIGNIN_LINK_xpath
+2025-11-06 18:39:27.248 DEBUG ApplicationKeywords:188 - Checking presence of SIGNIN_LINK_xpath
+2025-11-06 18:39:27.598 DEBUG ApplicationKeywords:188 - Clearing text field USERNAME_INPUT_xpath
+2025-11-06 18:39:27.598 DEBUG ApplicationKeywords:188 - Checking presence of USERNAME_INPUT_xpath
+2025-11-06 18:39:27.646 DEBUG ApplicationKeywords:188 - Typing in USERNAME_INPUT_xpath . Data j2ee
+2025-11-06 18:39:27.646 DEBUG ApplicationKeywords:188 - Checking presence of USERNAME_INPUT_xpath
+2025-11-06 18:39:27.684 DEBUG ApplicationKeywords:188 - Clearing text field PASSWORD_INPUT_xpath
+2025-11-06 18:39:27.684 DEBUG ApplicationKeywords:188 - Checking presence of PASSWORD_INPUT_xpath
+2025-11-06 18:39:27.739 DEBUG ApplicationKeywords:188 - Typing in PASSWORD_INPUT_xpath . Data j2ee
+2025-11-06 18:39:27.740 DEBUG ApplicationKeywords:188 - Checking presence of PASSWORD_INPUT_xpath
+2025-11-06 18:39:27.789 DEBUG ApplicationKeywords:188 - Clicking on LOGIN_BUTTON_xpath
+2025-11-06 18:39:27.789 DEBUG ApplicationKeywords:188 - Checking presence of LOGIN_BUTTON_xpath
+2025-11-06 18:39:29.852 DEBUG ApplicationKeywords:188 - Checking presence of DASHBOARD_CONTENT_id
